@@ -11,6 +11,7 @@ Welcome to the official documentation for **ImmunoSPdb**, a comprehensive, manua
 Usmani, S. S., Agrawal, P., Sehgal, M., Patel, P. K., & Raghava, G. P. S. (2019). 
 **ImmunoSPdb: an archive of immunosuppressive peptides.** *Database*, 2019, baz012. 
 [https://doi.org/10.1093/database/baz012](https://doi.org/10.1093/database/baz012)
+ZONEDO;-(https://doi.org/10.5281/zenodo.20094988)
 
 ---
 
